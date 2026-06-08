@@ -149,7 +149,7 @@ with tab3:
             st.image(
                 image,
                 caption="Uploaded Image",
-                use_container_width=True
+                use_container_width=350
             )
 
             # Convert PIL image to NumPy array
