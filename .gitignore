@@ -1,0 +1,4 @@
+myvenv/ 
+test_imgs/ 
+__pycache__/ 
+*.pyc 
